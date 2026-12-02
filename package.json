@@ -1,0 +1,29 @@
+{
+  "name": "dglab-live-bridge",
+  "version": "1.0.0",
+  "description": "DG-LAB 4.0 (V4 官方协议) 直播礼物联动控制台 + OBS 超清动态礼物菜单 & 状态挂件",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "keywords": [
+    "dglab",
+    "dg-lab",
+    "coyote",
+    "dglab-kit",
+    "obs",
+    "vtuber",
+    "live-stream",
+    "douyin",
+    "bilibili"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "dglab-kit": "^1.0.5",
+    "qrcode": "^1.5.4"
+  }
+}

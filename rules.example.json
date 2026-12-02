@@ -1,0 +1,82 @@
+{
+  "relayUrl": "wss://trex.dungeon-lab.cn/v4",
+  "enabled": true,
+  "platforms": {
+    "douyin": true,
+    "bilibili": true
+  },
+  "waveform": "PULSE",
+  "autoRotateWaveform": true,
+  "waveformRotateSeconds": 10,
+  "maxStrength": 60,
+  "fullFireStrength": 40,
+  "fullFireSeconds": 10,
+  "multiplyByCount": true,
+  "autoZeroWhenTimerEnds": true,
+  "rules": [
+    {
+      "id": "add_strength",
+      "name": "增加档位 (+10档)",
+      "action": "add_strength",
+      "gifts": ["小心心"],
+      "value": 10,
+      "enabled": true
+    },
+    {
+      "id": "sub_strength",
+      "name": "减少档位 (-10档)",
+      "action": "sub_strength",
+      "gifts": ["亲吻"],
+      "value": 10,
+      "enabled": true
+    },
+    {
+      "id": "add_time",
+      "name": "增加时间 (+60秒)",
+      "action": "add_time",
+      "gifts": ["棒棒糖"],
+      "value": 60,
+      "enabled": true
+    },
+    {
+      "id": "sub_time",
+      "name": "减少时间 (-60秒)",
+      "action": "sub_time",
+      "gifts": ["大啤酒"],
+      "value": 60,
+      "enabled": true
+    },
+    {
+      "id": "blindbox_time",
+      "name": "盲盒随机加时 (0~5秒)",
+      "action": "blindbox_time",
+      "gifts": ["人气票"],
+      "minSeconds": 0,
+      "maxSeconds": 5,
+      "enabled": true
+    },
+    {
+      "id": "clear_strength",
+      "name": "清空全部档位与时间 (归零)",
+      "action": "clear_strength",
+      "gifts": ["为你加冕"],
+      "enabled": true
+    },
+    {
+      "id": "enable_b",
+      "name": "开启 B 通道",
+      "action": "enable_b",
+      "gifts": ["跑车"],
+      "enabled": true
+    },
+    {
+      "id": "full_fire",
+      "name": "火力全开 (30秒)",
+      "action": "full_fire",
+      "gifts": ["一束花开"],
+      "seconds": 30,
+      "strength": 60,
+      "enabled": true
+    }
+  ]
+}
